@@ -1,0 +1,37 @@
+[
+  {
+    "email": "",
+    "fullName": "",
+    "phone": null,
+    "password": "",
+    "roles": ["super-admin"]
+  },
+  {
+    "email": "",
+    "fullName": "",
+    "phone": null,
+    "password": "",
+    "roles": ["user-manager"]
+  },
+  {
+    "email": "",
+    "fullName": "",
+    "phone": null,
+    "password": "",
+    "roles": ["auditor"]
+  },
+  {
+    "email": "",
+    "fullName": "",
+    "phone": null,
+    "password": "",
+    "roles": ["member"]
+  },
+  {
+    "email": "",
+    "fullName": "",
+    "phone": null,
+    "password": "",
+    "roles": ["member", "tro-giang"]
+  }
+]
