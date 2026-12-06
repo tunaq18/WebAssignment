@@ -1,4 +1,4 @@
-const API_BASE = "https://webassignment-kzvf.onrender.com";
+const API_BASE = "https://webassignment-kzvf.onrender.com/api/v1";
 const TOKEN_KEY = "rbac_token";
 const LOGIN_PATH = "/auth/tokens";
 
